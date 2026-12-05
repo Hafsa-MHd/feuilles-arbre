@@ -19,4 +19,15 @@ Le détail est dans [cr_feuilles_HafsaMehdaoui.pdf](cr_feuilles_HafsaMehdaoui.pd
 - `TP_32types.py` — 32 espèces. Les images sont dans `data_32_classes/`.
 - `TP_32types_regularise.py` — la même base, avec augmentation et dropout.
 
-Les photos ne sont pas dans ce dépôt. TensorFlow et Matplotlib suffisent pour relancer un script.
+Les photos ne sont pas dans ce dépôt : les précisions du tableau viennent du compte rendu et ne peuvent pas être recalculées à partir du dépôt seul. L'initialisation des poids n'étant pas fixée, un nouvel entraînement peut donner des valeurs différentes.
+
+## Lancer
+
+Placer les photos comme indiqué ci-dessus, puis, depuis ce dossier :
+
+```shell
+python -m pip install -r requirements.txt
+python TP_4types.py
+python TP_32types.py
+python TP_32types_regularise.py
+```
